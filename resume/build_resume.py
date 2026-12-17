@@ -280,7 +280,7 @@ def build(path: str = OUT) -> str:
 
     section("EXPERIENCE")
     org_date(
-        "Android App Development Intern (Generative AI) — MindMatrix (Remote)",
+        "Android App Development Intern (GenAI) — MindMatrix, Remote",
         "Feb 2026 — May 2026",
     )
     bullets(
